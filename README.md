@@ -1,25 +1,39 @@
-### Deadline:
-This work should be completed before the exercise on **Friday 28th January**.
+# Linked Lists
+We start our exploration of datastructures with the simplest, the linked list. A linked list allows for a collection of data to be organised as a sequence that preserves the order in which elements are added to the datastructure. To achieve this, we have list elements that are responsible for both storing the data as well as a pointer/reference to the next list element, and so on.
 
-### Instructions
+### 💀 Deadline
+This work should be completed before the exercise on **Friday 27th January**.
+
+### 👩‍🏫 Instructions
 For instructions on how to do and submit the assignment, please see the
-[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-21/course-instructions#assignments).
+[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-22/course-instructions#assignments).
 
-### Preparation
-You must read and answer the questions in the OLI material:
+### 📝 Preparation
+- Read and answer questions in [Module 5: Linked Lists](https://kth.oli.cmu.edu/jcourse/workbook/activity/page?context=8af631a8ac1f088857330ba045ac42b0)
+  - If you have not done so, goto https://kth.oli.cmu.edu/, signup and register for the course key `dd1338-ht22`
 
-- Read [Module 5: Linked Lists](https://kth.oli.cmu.edu/jcourse/webui/syllabus/module.do?context=4664ba6bac1f08884b859a791f0c995f)
-  - If you have not done so, goto https://kth.oli.cmu.edu/, signup and register for the course key `dd1338-ht21`
+### ✅ Learning Goals
+* Interpreting inheritance relationships and their implications
+* Differentiating between static and dynamic types
+* Implementing a linked list in Java
+* Estimating the time complexity of operations on a linked list
 
-You may also want to read the former course text:
-- Objects first with Java 5th ed (or 6th ed): Chapter 9 (or Chapter 11) Improving Structure with Inheritance
+### 🚨 Troubleshooting Guide
+If you have any questions or problems, follow this procedure: <br/>
 
+1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-22/help/issues). Are other students asking about your problem?
+2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-22/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
+3. Ask a TA in person during the [weekly lab](https://queue.csc.kth.se/Queue/INDA). Check your schedule to see when the next lab is.
+
+We encourage you to discuss with your course friends, but **do not share answers**! Similarily, use of AI services  🤖 are great to *help explain things*, but please **do not submit AI-generated solutions** - you must be both responsible for your own solutions and be able to explain them under examination.
+
+### 🏛 Assignment
 Please commit any Java code developed to the [`src`](src) folder and any
 written answers to the [`docs`](docs) folder.
 
-### Task 1 - Inheritance
+### Inheritance
 
-#### Exercise 9.11 (11.11)
+#### Exercise 14.1.1
 Assume that you see the following lines of code:
 
 ```java
@@ -30,11 +44,11 @@ dev.getName();
 `Printer` is a subclass of `Device`. Which of these classes must have a
 definition of method `getName` for this code to compile?
 
-#### Exercise 9.12 (11.12)
+#### Exercise 14.1.2
 In the same situation as in the previous exercise, if both classes have an
 implementation of `getName`, which one will be executed?
 
-#### Exercise 9.13 (11.13)
+#### Exercise 14.1.3
 Assume that you write a class `Student` that does not have a declared
 superclass. You do not write a `toString` method. Consider the following lines
 of code:
@@ -47,7 +61,7 @@ String s = st.toString();
 Will these lines compile? If so, what exactly will happen when you try to
 execute?
 
-#### Exercise 9.14 (11.14)
+#### Exercise 14.1.4
 In the same situation as before (class `Student`, no `toString` method), will
 the following lines compile? Why?
 
@@ -56,7 +70,7 @@ Student st = new Student();
 System.out.println(st);
 ```
 
-#### Exercise 9.15 (11.15)
+#### Exercise 14.1.5
 Assume that your class `Student` overrides `toString` so that it returns the
 student's name. You now have a list of students. Will the following code
 compile? If not, why not? If yes, what will it print? Explain in detail what
@@ -67,10 +81,6 @@ for (Object st : myList) {
     System.out.println(st);
 }
 ```
-
-#### Exercise 9.16 (11.16)
-Write a few lines of code that result in a situation where a variable `x` has
-the static type `T` and the dynamic type `D`.
 
 ### Task 2 - Linked Lists
 A list, a number of elements ordered in a linear structure, is perhaps the
@@ -124,6 +134,7 @@ private static class ListElement<T> {
     }
 }
 ```
+
 Note that the fields of `ListElement` are `public`, so they are meant to be
 accessed directly (e.g. with `elem.data`), and not via getter/setter.
 
@@ -131,17 +142,19 @@ A _doubly_ linked list would also have a reference to the previous element, but
 that slightly complicates some operations, so we will stick to a singly linked
 list this time around.
 
-##### You are to complete the following tasks:
+#### Exercise 14.2.1
+Implement a singly linked list. A code skeleton can be found in the file 
+[src/LinkedList.java](src/LinkedList.java). You are not allowed to change the
+API of the class. That is to say, you are not allowed to modify the
+signatures of the public methods in the class `LinkedList`, or add any new
+public methods.  Be sure to read through the method comments thoroughly!
 
-1. Implement a singly linked list. A code skeleton can be found in the file
-   [src/LinkedList.java](src/LinkedList.java). You are not allowed to change the
-   API of the class. That is to say, you are not allowed to modify the
-   signatures of the public methods in the class `LinkedList`, or add any new
-   public methods.  Be sure to read through the method comments thoroughly!
+> **Assistant's note:** Notice that we have made use of an inner class in [src/LinkedList.java](src/LinkedList.java), that is, List Element is defined inside the LinkedList class. As this is such a simple class and closely related to the outer class, this is a more readable and maintainable solution.
 
-2. Calculate the asymptotic worst-case-time for all public methods in your
-   implementation. Express the time as a function of the number of elements `n`
-   in the list. Put your answers in [`docs/README.md`](docs/README.md)
+#### Exercise 14.1.2
+Calculate the time complexity using asymptotic notion for the worst-case for all public methods in your
+implementation. Express the time as a function of the number of elements `n`
+in the list. Put your answers in [`docs/README.md`](docs/README.md),
 
 ### Testing
 Testing this week is important, and can be somewhat difficult. It is doubly
@@ -157,3 +170,10 @@ A 5th invariant, that is difficult to test without exposing too much of the
 data structure, can be good to have in mind:
 
 5. last.next == null
+
+### 🙏 Acknowledgment
+This task was designed by:               <br>
+Simon Larsén                             <br>
+Anton Lyxell                             <br>
+Stefan Nilsson                           <br>
+Ric Glassey                              <br>
