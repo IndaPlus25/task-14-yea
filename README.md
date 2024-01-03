@@ -153,7 +153,7 @@ public methods.  Be sure to read through the method comments thoroughly!
 
 > **Assistant's note:** Notice that we have made use of an inner class in [src/LinkedList.java](src/LinkedList.java), that is, List Element is defined inside the LinkedList class. As this is such a simple class and closely related to the outer class, this is a more readable and maintainable solution.
 
-#### Exercise 14.1.2
+#### Exercise 14.2.2
 Calculate the time complexity using asymptotic notion for the worst-case for all public methods in your
 implementation. Express the time as a function of the number of elements `n`
 in the list. Put your answers in [`docs/README.md`](docs/README.md),
