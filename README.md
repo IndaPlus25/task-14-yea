@@ -2,7 +2,7 @@
 We start our exploration of datastructures with the simplest, the linked list. A linked list allows for a collection of data to be organised as a sequence that preserves the order in which elements are added to the datastructure. To achieve this, we have list elements that are responsible for both storing the data as well as a pointer/reference to the next list element, and so on.
 
 ### 💀 Deadline
-This work should be completed before the exercise on **Friday 26th January** (early groups) or **Monday 29th January** (later groups).
+This work should be completed before the exercise on **Friday 26th January**.
 
 ### 👩‍🏫 Instructions
 For instructions on how to do and submit the assignment, please see the
