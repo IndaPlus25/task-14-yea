@@ -2,17 +2,15 @@
 We start our exploration of datastructures with the simplest, the linked list. A linked list allows for a collection of data to be organised as a sequence that preserves the order in which elements are added to the datastructure. To achieve this, we have list elements that are responsible for both storing the data as well as a pointer/reference to the next list element, and so on.
 
 ### 💀 Deadline
-This work should be completed before the exercise on **Friday 26th January**.
+This work should be completed before the exercise on **Friday 24th January**.
 
 ### 👩‍🏫 Instructions
 For instructions on how to do and submit the assignment, please see the
-[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-23/course-instructions#assignments).
+[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-24/course-instructions#assignments).
 
 ### 📝 Preparation
-- Read and answer all questions in Module 5: [Linked Lists](https://qbl.sys.kth.se/sections/dd1338_ht23_algoritmer_och_dat/container/linked_lists)
-- You can access the OLI material both:
-  - via Canvas (see the [OLI Torus SE](https://canvas.kth.se/courses/42831/external_tools/4248) link in the left menu)
-  - or directly at this [webpage](https://qbl.sys.kth.se/sections/dd1338_ht23_algoritmer_och_dat/container/linked_lists)
+- Review the lecture slides on [linked lists](https://docs.google.com/presentation/d/1fee4cIWK0ZuMMNGa7AQHYM_ZOJ-UIKB-a9lquJtyXLs/edit#slide=id.p) and [polymorphism](https://docs.google.com/presentation/d/1Ur8Ii8DtgZJP1n8s_XHaPPafZSq4PFCU01MxEdsEL24/edit#slide=id.p).
+- Read and answer all questions in Module 5: [Linked Lists](https://qbl.sys.kth.se/sections/dd1338_ht24_algorithms_and_dat/lesson/hyn0i_linked_lists_3xea0)
 
 ### ✅ Learning Goals
 * Interpreting inheritance relationships and their implications
@@ -23,11 +21,11 @@ For instructions on how to do and submit the assignment, please see the
 ### 🚨 Troubleshooting Guide
 If you have any questions or problems, follow this procedure: <br/>
 
-1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-23/help/issues). Are other students asking about your problem?
-2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-23/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
+1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-24/help/issues). Are other students asking about your problem?
+2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-24/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
 3. Ask a TA in person during the [weekly lab](https://queue.csc.kth.se/Queue/INDA). Check your schedule to see when the next lab is.
 
-We encourage you to discuss with your course friends, but **do not share answers**! Similarily, use of AI services  🤖 are great to *help explain things*, but please **do not submit AI-generated solutions** - you must be both responsible for your own solutions and be able to explain them under examination.
+We encourage you to discuss with your course friends, but **do not share answers**! Similarily, use of AI services 🤖 are great to *help explain things*, but please **do not submit AI-generated solutions** - you must be both responsible for your own solutions and be able to explain them under examination.
 
 ### 🏛 Assignment
 Please commit any Java code developed to the [`src`](src) folder and any
